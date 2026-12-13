@@ -123,3 +123,4 @@ Copy the project folder and its working directory together, then reopen the proj
 Bentley ContextCapture is a product of Bentley Systems, Incorporated. Windows is a trademark of Microsoft Corporation. File formats and feature names belong to their respective owners. Consult Bentley documentation for version-specific behavior.
 
 <!-- m:a0b8d6361d -->
+
